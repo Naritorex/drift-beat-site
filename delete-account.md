@@ -19,7 +19,7 @@ Your account is deleted straight away. The game then starts a new, empty account
 
 Use this if you've uninstalled the game or lost your phone.
 
-Email **naritorad@gmail.com** with the subject "Delete my account", and include:
+Email **ultimateprag@gmail.com** with the subject "Delete my account", and include:
 
 - **your Player ID:** nine letters and numbers, like 7K2-9QX-4MD. In the game it's in your profile (tap your name at the top left, then look under ACCOUNT) and in Settings → Account;
 - **or, if you signed in with Google or Apple and don't have your Player ID:** send the email from that account's address, or tell us the address.
@@ -50,12 +50,12 @@ We may ask you to confirm that the account is yours. We delete it within 30 days
 - **A like:** open the level's page in BROWSE and tap LIKE again.
 - **A block:** Settings → Account → Blocked makers → Unblock.
 - **A level saved to your account:** delete it in CREATE (open the level, then HOLD TO DELETE). While you're signed in, it's deleted from your account too.
-- **A published level:** email naritorad@gmail.com with its code. Deleting it in CREATE doesn't take it out of BROWSE.
+- **A published level:** email ultimateprag@gmail.com with its code. Deleting it in CREATE doesn't take it out of BROWSE.
 - **Your maker name:** change it in your profile.
-- **Anything else,** such as your cloud save or a report you made: email naritorad@gmail.com with your Player ID and tell us what to delete. We'll do it within 30 days.
+- **Anything else,** such as your cloud save or a report you made: email ultimateprag@gmail.com with your Player ID and tell us what to delete. We'll do it within 30 days.
 
 Signing out (Settings → Account → Sign out) stops saving to the cloud, but doesn't delete anything.
 
 ## Questions
 
-Email **naritorad@gmail.com**. Our [privacy policy](privacy.html) explains what the game collects and why.
+Email **ultimateprag@gmail.com**. Our [privacy policy](privacy.html) explains what the game collects and why.

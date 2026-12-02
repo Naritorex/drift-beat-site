@@ -8,7 +8,7 @@ Drift Beat is a rhythm driving game for phones, made for phonk. Swipe, drift and
 
 ## Support
 
-Something wrong, a question, or a level to report? Email **naritorad@gmail.com**.
+Something wrong, a question, or a level to report? Email **ultimateprag@gmail.com**.
 
 If it's about your account, your purchases or your levels, include your Player ID: in the game, tap your name at the top left and look under ACCOUNT.
 

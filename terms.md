@@ -4,7 +4,7 @@ title: Drift Beat terms of use
 
 # Drift Beat terms of use
 
-*Effective date: 28 November 2026*
+*Effective date: 2 December 2026*
 
 These terms are an agreement between you and ultimateprag ("we", "us"), who makes Drift Beat. They cover the game, its online features and this website. By playing Drift Beat, you agree to them. Our [privacy policy](privacy.html) explains what we collect and why.
 
@@ -52,11 +52,11 @@ Don't publish:
 
 ### If we act on your level or account
 
-Email naritorad@gmail.com with your Player ID (in your profile, under ACCOUNT). We'll tell you why we acted, and we'll look again if you think we got it wrong.
+Email ultimateprag@gmail.com with your Player ID (in your profile, under ACCOUNT). We'll tell you why we acted, and we'll look again if you think we got it wrong.
 
 ### Reporting illegal content
 
-Anyone, even without the game, can report a level they believe is illegal: email naritorad@gmail.com with the level's code (like 7K2-9QX-4MD) and why. We'll review it and tell you what we did.
+Anyone, even without the game, can report a level they believe is illegal: email ultimateprag@gmail.com with the level's code (like 7K2-9QX-4MD) and why. We'll review it and tell you what we did.
 
 ## Publishing levels
 
@@ -84,10 +84,11 @@ Anyone, even without the game, can report a level they believe is illegal: email
 
 ## Revs and rewards
 
-- Revs are Drift Beat's in-game currency. You earn them by playing (the first stars on a level, finished runs, Endless, the daily road, the tutorial, the 7-day login, the prize wheel and daily quests) and can buy them in packs. Revs from play are capped each day.
+- Revs are Drift Beat's in-game currency. You earn them by playing (the first stars on a level, finished runs, Endless, the daily road, the tutorial, the 7-day login, the prize wheel, daily quests and rewarded ads) and can buy them in packs. Revs from play are capped each day.
 - Revs aren't money: they have no cash value, can't be exchanged for money or anything outside the game, and can't be sold, traded or transferred to another player. They're spent on items in the game, which you then have under the licence above. Every item priced in revs shows about what it costs in money.
 - Your revs are kept with your account on our server. They don't expire, but deleting your account deletes them, and what you got with them, for good. Sign in with Google or Apple to keep them on a new phone.
 - If a rev pack is refunded or charged back, its revs are taken back, even if that leaves your balance below zero; you keep what you'd already got, but can't spend revs until it's back above zero.
+- Some rewards come from watching an ad when you ask for one: a run's revs again, 50 revs, a second quest swap, or a car or a part to try for a run or three. Each is capped. If you've bought a car bundle, a kit or the Full Garage, you get them without the ad. We may change what an ad gives, or stop offering one.
 - The prize wheel's spins are free: one a day, one more for finishing the day's three quests and one more for watching an ad. Spins are never sold, for money or revs. The wheel's odds are shown in the game (ODDS), and its prizes are revs or items you don't own yet.
 - The Fastback and the Touge, and some emblems, are earned only and never sold.
 - We may change what things cost in revs, what play earns, the login's rewards, the wheel and the quests. A change never takes away revs you have or items you own.
@@ -135,4 +136,4 @@ These terms are governed by the laws of the State of New Jersey, United States. 
 
 ## Contact
 
-ultimateprag · **naritorad@gmail.com**
+ultimateprag · **ultimateprag@gmail.com**
