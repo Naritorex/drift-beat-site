@@ -4,7 +4,7 @@ title: Drift Beat privacy policy
 
 # Drift Beat privacy policy
 
-*Effective date: 2 December 2026*
+*Effective date: 23 December 2026*
 
 Drift Beat is a rhythm driving game for phones. It's made by ultimateprag, an independent developer ("we", "us"). This policy explains what information the game collects, why, who else handles it, how long it's kept, and how you can see or delete it. It covers the Drift Beat app on Android and iPhone, its online features, and this website.
 
@@ -15,7 +15,7 @@ Questions? Email **ultimateprag@gmail.com**.
 - **The game works offline.** Levels, Endless, the editor, the Garage and your progress live on your phone.
 - **Online, you get an anonymous account.** The first time the game goes online, it quietly makes an account for you with a random Player ID. No name, email or password needed. It's used for BROWSE (playing and liking other players' levels), for publishing your own levels and for your maker name.
 - **Signing in is optional.** Sign in with Google (Android) or Apple (iPhone) and your progress and levels are saved online, so they come back on a new phone. We then also receive that account's email address.
-- **Ads only when you ask for one.** On Android and iPhone you can watch an ad for another ranked try on the daily road (two a day), another spin of the daily prize wheel (one a day), a run's revs again (three a day), 50 revs (three a day), a second daily quest swap (one a day), or a car you don't own yet for a run, or a paint, neon, rims, tyres or steering wheel for three. If you've bought a car bundle, a kit or the Full Garage, you get these without the ad. Those ads come from Google AdMob, whose software in the game collects some information from your phone to show and measure them (see "Ads"). Nothing else in the game shows ads, the PC version has none, and we have no analytics. We don't sell your information.
+- **Ads only when you ask for one.** On Android and iPhone you can watch an ad for another spin of the daily prize wheel (one a day), a run's revs again (three a day), 50 revs (three a day), a second daily quest swap (one a day), a car you don't own yet for a run, a paint, neon, rims, tyres or steering wheel for three, or the chance to keep going after a wreck (once a try at a level). If you've bought a car bundle, a kit or the Full Garage, you get these without the ad. Those ads come from Google AdMob, whose software in the game collects some information from your phone to show and measure them (see "Ads"). Nothing else in the game shows ads, the PC version has none, and we have no analytics. We don't sell your information.
 - **The daily road has a public board.** A ranked run's distance and a replay of your moves go to our server to be checked and ranked, and your best each day shows on that day's board with your maker name.
 - **Purchases go through Google Play or the App Store.** We never see your card or payment details. We keep a record of what you bought so we can check it with the store.
 - **Revs live on our server.** The revs you earn and spend, your daily login, prize wheel spins and daily quests are recorded with your account, so your balance can't be faked or lost when you change phones (sign in to keep it).
@@ -73,7 +73,7 @@ When you start a ranked try on the daily road, our server records it: the day, t
 
 ### Ads (only if you ask for one)
 
-The only ads in the game are rewarded ones, each for something you choose: another ranked try on the daily road once the free one's spent (up to two a day), one more spin of the daily prize wheel a day, a run's revs again on its results (three a day), 50 revs in GET REVS (three a day), a second swap of a daily quest (one a day), and in the Garage a car you don't own yet for one run, or a paint, neon, rims, tyres or steering wheel for three. If you've bought a car bundle, a kit or the Full Garage, you get them without watching. Then, and only then, the game starts Google's Mobile Ads SDK (AdMob) and loads an ad. In the EEA, the UK and Switzerland it first shows Google's consent form, and you can change your choice at any time in Settings → **Ad privacy choices**. On iPhone it also asks whether apps may track you (App Tracking Transparency).
+The only ads in the game are rewarded ones, each for something you choose: one more spin of the daily prize wheel a day, a run's revs again on its results (three a day), 50 revs in GET REVS (three a day), a second swap of a daily quest (one a day), in the Garage a car you don't own yet for one run, or a paint, neon, rims, tyres or steering wheel for three, and after a wreck the chance to keep going (once a try at a level). If you've bought a car bundle, a kit or the Full Garage, you get them without watching. Then, and only then, the game starts Google's Mobile Ads SDK (AdMob) and loads an ad. In the EEA, the UK and Switzerland it first shows Google's consent form, and you can change your choice at any time in Settings → **Ad privacy choices**. On iPhone it also asks whether apps may track you (App Tracking Transparency).
 
 Each ad the game loads carries a random code made for that ad alone. When you watch it to its reward, Google tells our server that code, so a reward is given only for an ad really watched, and only once. The code says nothing about you, and no ID of yours goes to Google with the ads.
 
@@ -123,6 +123,18 @@ Revs are the game's currency: you earn them by playing and can buy them in packs
 
 We use this to keep your balance right, to give you what you earned or bought, to hold play revs to the day's limit and to catch cheating. It stays with your account until you delete it.
 
+### How new players get on
+
+So we can find out where the game loses new players and fix it, our server keeps one small record of how your first tutorial and first level went, with your account:
+
+- the furthest lesson of the tutorial you reached;
+- how many times you failed each lesson, how many moves you made in it, and what the last fail was (hitting a wall, for example);
+- whether you finished the tutorial, quit it or signed in from it, and whether it was the game's first launch;
+- the first level you tried (one of the game's own by its name; otherwise only that it was a public level or one of yours), how many attempts you made at it and how far you got;
+- the game's version, and when the record began and last changed.
+
+Only we see it. It's counted together with other players' and never used for ads. It's kept for new players alone, stops once you've finished your first level, and is deleted after 180 days, or with your account.
+
 ### Purchases
 
 Google Play or the App Store takes your payment. We never receive your card number or any other payment details.
@@ -142,7 +154,7 @@ We receive your email address and what you write. We use them to answer you and 
 ### What we never collect
 
 - No ads other than the rewarded ones you choose to watch (see "Ads"). The game itself never reads your advertising ID; Google's ad SDK does, as "Ads" describes.
-- No analytics or tracking tools in the game, and no advertising tools but Google's, for those ads.
+- No analytics or tracking tools from other companies in the game (our own small count of new players' first steps is described in "How new players get on"), and no advertising tools but Google's, for those ads.
 - No location (Google's ad SDK estimates a rough one from your IP address, as above), contacts, photos, camera or microphone.
 - Nothing from other apps on your phone.
 
@@ -163,7 +175,7 @@ We don't sell your information, and we don't give it to advertisers or data brok
 ## Our legal bases (EEA, UK and Switzerland)
 
 - **To provide the game you asked for (contract):** your account, signing in, the cloud save, BROWSE, publishing, the daily road's board, your revs, the daily login, the prize wheel and quests, and unlocking and restoring what you buy.
-- **Our legitimate interests:** keeping players safe and the game fair and secure. That covers the word filter, reports, moderation and bans, checking purchases, ranked runs and the revs you claim against cheating and fraud, and the security logs. You can object to this (see "Your rights").
+- **Our legitimate interests:** keeping players safe and the game fair and secure. That covers the word filter, reports, moderation and bans, checking purchases, ranked runs and the revs you claim against cheating and fraud, and the security logs. You can object to this (see "Your rights"). And making the game better for new players, with the record in "How new players get on", which you can object to as well.
 - **Legal obligations:** answering lawful requests from authorities.
 - **Consent:** personalised ads in the EEA, the UK and Switzerland, asked for with Google's consent form before any ad loads. You can change your mind at any time in Settings → Ad privacy choices.
 
@@ -175,13 +187,14 @@ We don't sell your information, and we don't give it to advertisers or data brok
 - **Reports:** kept until we've dealt with them. After that they no longer point to the player who made them.
 - **The daily road:** a ranked run's replay is deleted after 30 days; your ranked runs, daily bests, streak and the ads you watched for rewards stay with your account until you delete it.
 - **Revs:** the record of your revs, your login days, prize wheel spins, quests and what they gave you stay with your account until you delete it.
+- **How new players get on:** 180 days, or until you delete your account.
 - **Purchase records:** until you delete your account, when they're deleted with it. Google Play or the App Store keeps its own record, and RESTORE PURCHASES checks it again in a new account. A purchase the store tells us about that no account has claimed is deleted after 30 days.
 - **Sign-in sessions:** until you sign out or your account is deleted. **Server logs:** about a week.
 - **Backups:** our host keeps daily backups for 7 days, so deleted information is gone from them within 7 days.
 
 ## Deleting your information
 
-- **In the game:** Settings (the gear, top right) → Account → hold HOLD TO DELETE ACCOUNT. Your account, cloud save, levels, published levels, likes, plays, clears, blocks, ranked runs, revs (and their records) and purchase records are deleted at once. If you signed in with Apple, we also tell Apple to end the game's sign-in with your Apple ID.
+- **In the game:** Settings (the gear, top right) → Account → hold HOLD TO DELETE ACCOUNT. Your account, cloud save, levels, published levels, likes, plays, clears, blocks, ranked runs, revs (and their records), the record of your first steps and purchase records are deleted at once. If you signed in with Apple, we also tell Apple to end the game's sign-in with your Apple ID.
 - **By email:** if you no longer have the game, email ultimateprag@gmail.com with your Player ID. The steps are on [Delete your account](delete-account.html), with how to delete some things and keep your account.
 
 Uninstalling the game doesn't delete your account. Deleting your account doesn't delete what's on your phone, and doesn't take back what you bought from the store (a bundle or kit): restore it with RESTORE PURCHASES in the SHOP. Your revs, and what you got with them or earned (from the login, the wheel or quests), belong to the account: deleting it deletes them for good.
