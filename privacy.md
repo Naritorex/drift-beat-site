@@ -43,7 +43,7 @@ Uninstalling the game, or clearing its data in your phone's settings, deletes th
 - a sign-in session, kept on your phone and on our servers, so the game stays signed in;
 - your account's status: whether you may publish, whether your painted covers show publicly, whether you're banned, and which version of the level rules you've accepted.
 
-We use these to run the online features: so a like or a play counts once per player, so your published levels belong to you, so we can let you publish while publishing is invite-only, so we can find your account when you write to us, and to stop abuse.
+We use these to run the online features: so a like or a play counts once per player, so your published levels belong to you, so we can find your account when you write to us, and to stop abuse.
 
 ### Signing in with Google or Apple (optional)
 
@@ -94,15 +94,15 @@ Your maker name is the name you choose for your levels. The game checks it with 
 
 ### Publishing a level
 
-Publishing is invite-only at first. When you publish a level, we store it and show other players:
+To publish a level, you sign in with Google or Apple (see above). When you publish one, we store it and show other players:
 
 - the level, without the editor's working data;
 - its title and the line you wrote about it (both checked by the word filter);
 - your maker name, and a random ID for you as its maker, so the game can tell makers apart and blocking works;
-- a picture of part of the level's road, which the game draws from the level (the "snapshot"), for its card;
+- how your car looks (which car, its paint and its neon), which the game draws on the level's card;
 - when it was published and updated, and how many likes, plays and clears it has.
 
-If your level has a 32 × 32 cover you painted, it's stored with the level too, but other players only see it once we've marked you as a trusted maker. Until then they see the snapshot.
+If your level has a 32 × 32 cover you painted, it's stored with the level too, but other players only see it once we've marked you as a trusted maker. Until then they see the card with your car.
 
 Anyone can see a published level in BROWSE, or open it with its code. Players who play it download a copy to their phone. We use all this to share your level and to moderate what's published: the word filter, reports and our own review.
 
@@ -111,7 +111,7 @@ Anyone can see a published level in BROWSE, or open it with its code. Players wh
 - **Likes:** which levels you've liked.
 - **Plays:** that you started a level from BROWSE, counted once per level per day, and whether it played to the level's own song, to an MP3 of yours or to the practice beat, so we can see how levels that need your own MP3 are played. Never which file it is, its name or anything in it: your MP3s stay on your phone.
 - **Clears:** that you finished a level with no crashes.
-- **Reports:** the level you reported and the reason you picked (its card, its name or its maker's, the level itself, spam). When three different players report a level, it's hidden automatically until we've looked at it.
+- **Reports:** the level you reported and the reason you picked (its card, its name or its maker's, the level itself, spam). When three different players report a level, it's hidden automatically until we've looked at it. A report also sends a notification to our own phone, through a notification service (ntfy): it carries the level's code and the reason, never who reported it or who made the level.
 - **Blocks:** the makers you've blocked, so their levels leave your BROWSE.
 - **Searches:** what you type in BROWSE's search is sent to our server to find levels. We don't keep it.
 

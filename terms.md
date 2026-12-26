@@ -23,7 +23,7 @@ You must be 13 or older to play Drift Beat. If you're under 18, or under the age
 
 - The first time the game goes online, it makes an anonymous account for you. You can also sign in with Google or Apple to keep your progress on a new phone.
 - Keep your phone and your Google or Apple account secure: anyone who can use them can use your Drift Beat account.
-- Don't use someone else's account, and don't make new accounts to get around a ban or the publishing invite.
+- Don't use someone else's account, and don't make new accounts to get around a ban or a limit.
 - You can delete your account at any time in the game (Settings → Account) or [by email](delete-account.html).
 
 ## The level rules
@@ -46,7 +46,7 @@ Don't publish:
 
 - The game checks titles, lines and maker names with a word filter, and refuses the ones it catches.
 - Any player can report a level from its page in BROWSE: its card, its name or its maker's, the level itself, or spam. When three different players report the same level, it's hidden automatically until we've reviewed it.
-- We review reports ourselves. Depending on what we find, we may put the level back, reset its card to the snapshot of its road, take the level down, stop showing a maker's painted covers, stop a maker publishing, or ban an account. A banned account can't publish, and its levels leave BROWSE.
+- We review reports ourselves. Depending on what we find, we may put the level back, take its painted cover off, take the level down, stop showing a maker's painted covers, stop a maker publishing, or ban an account. A banned account can't publish, and its levels leave BROWSE.
 - We can act without a report too, and we may remove anything that breaks these rules or the law.
 - Any player can block a maker. That maker's levels then leave the blocker's BROWSE.
 
@@ -60,14 +60,14 @@ Anyone, even without the game, can report a level they believe is illegal: email
 
 ## Publishing levels
 
-- Publishing is invite-only while the game launches. We decide who can publish, and we may open, limit or stop publishing at any time.
-- To publish a level, you must have cleared it yourself (finished it from the start with no crashes), have a maker name, make it on a song from the game's library or one you added (never on the official levels' songs), and agree to the level rules. We may also ask you to sign in with Google or Apple before you publish.
+- Anyone can publish. We may limit, pause or stop publishing at any time, for everyone or for a maker who breaks these terms.
+- To publish a level, you must be signed in with Google or Apple, have cleared it yourself (finished it from the start with no crashes), have a maker name, make it on a song from the game's library or one you added (never on the official levels' songs), and agree to the level rules.
 - You can publish up to 20 new levels a day.
 
 ## Your levels, and what you let us do with them
 
 - Levels you make are yours.
-- When you publish a level, you give us a worldwide, non-exclusive, royalty-free licence to host, store, copy, show and share it in Drift Beat (in BROWSE, through its code and as a level of the day), to adapt it as the game needs (for example, drawing its card from its road), and to show it in screenshots and videos of the game. You also let every player download it and play it in the game.
+- When you publish a level, you give us a worldwide, non-exclusive, royalty-free licence to host, store, copy, show and share it in Drift Beat (in BROWSE, through its code and as a level of the day), to adapt it as the game needs (for example, drawing its card with your car on it), and to show it in screenshots and videos of the game. You also let every player download it and play it in the game.
 - The licence lasts while the level is published, plus the time our backups take to roll over. Copies that players have already downloaded may stay on their phones.
 - You promise that you have the right to publish what you publish, and that it follows these terms.
 - To take a published level down, email us its code, or delete your account. We don't have to keep or show any level.
