@@ -4,7 +4,7 @@ title: Drift Beat terms of use
 
 # Drift Beat terms of use
 
-*Effective date: 2 December 2026*
+*Effective date: 26 December 2026*
 
 These terms are an agreement between you and ultimateprag ("we", "us"), who makes Drift Beat. They cover the game, its online features and this website. By playing Drift Beat, you agree to them. Our [privacy policy](privacy.html) explains what we collect and why.
 
@@ -28,7 +28,7 @@ You must be 13 or older to play Drift Beat. If you're under 18, or under the age
 
 ## The level rules
 
-These rules cover everything you make that other players can see: level titles, the line about a level, your maker name, covers you paint, and the levels themselves, including what their walls, glass and other pieces spell out or draw. The game shows them in short before your first publish; this is the full version.
+These rules cover everything you make that other players can see: level titles, the line about a level, your maker name, covers you paint, and the levels themselves, including what their walls, glass and other pieces spell out or draw. The game shows them in short before your first publish, and on an iPhone before you first open BROWSE; this is the full version. We have no tolerance for objectionable content or for players who abuse others: such levels come down, and their makers lose publishing or their account.
 
 Don't publish:
 
@@ -61,7 +61,7 @@ Anyone, even without the game, can report a level they believe is illegal: email
 ## Publishing levels
 
 - Publishing is invite-only while the game launches. We decide who can publish, and we may open, limit or stop publishing at any time.
-- To publish a level, you must have cleared it yourself (finished it from the start with no crashes), have a maker name, use a song from the game's library (never a song you added), and agree to the level rules. We may also ask you to sign in with Google or Apple before you publish.
+- To publish a level, you must have cleared it yourself (finished it from the start with no crashes), have a maker name, make it on a song from the game's library or one you added (never on the official levels' songs), and agree to the level rules. We may also ask you to sign in with Google or Apple before you publish.
 - You can publish up to 20 new levels a day.
 
 ## Your levels, and what you let us do with them
@@ -105,7 +105,7 @@ Don't:
 ## The game
 
 - We, and the people we license from, own Drift Beat: its code, art, music, sounds and the levels we made. We give you a personal, non-exclusive, non-transferable licence to play it for your own non-commercial use, under these terms and your app store's.
-- Songs you add from your phone stay on your phone. Only add songs you have the right to use. Levels made on them can't be published.
+- Songs you add from your phone stay on your phone. Only add songs you have the right to use. A level you publish on one carries the song's name, its artist and a print of its rhythm, never the song: players who want to hear it bring their own copy.
 - We may change, pause or end the online features. We'll give reasonable notice before ending them for good. The game, and what you've bought, are made to keep working offline on your phone.
 - The online features may need the latest version of the game.
 
@@ -128,7 +128,7 @@ Apple's standard Licensed Application End User License Agreement applies alongsi
 
 ## Changes to these terms
 
-We may update these terms. We'll change the date at the top, and if a change matters, we'll tell you in the game before it takes effect. If the level rules change, the game asks you to agree to them again before you next publish.
+We may update these terms. We'll change the date at the top, and if a change matters, we'll tell you in the game before it takes effect. If the level rules change, the game asks you to agree to them again before you next publish, and on an iPhone before you next open BROWSE.
 
 ## Law
 

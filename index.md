@@ -4,7 +4,7 @@ title: Drift Beat
 
 # Drift Beat
 
-Drift Beat is a rhythm driving game for phones, made for phonk. Swipe, drift and jump on the beat down a road that builds itself to the music, twists into corkscrews, flips you upside down and drops away when the chorus hits. Build your own levels on a 3D map of the road, play levels other players made in BROWSE, race the daily road, and make your car your own in the Garage. Nothing random is for sale, and ads only if you choose to watch one, for an extra daily try or another spin of the prize wheel.
+Drift Beat is a rhythm driving game for phones, made for phonk. Swipe, drift and jump on the beat down a road that builds itself to the music, twists into corkscrews, flips you upside down and drops away when the chorus hits. Build your own levels on a 3D map of the road, play levels other players made in BROWSE, race the daily road, and make your car your own in the Garage. Nothing random is for sale. On Android an ad plays only if you choose to watch one for a reward, and on iPhone there are none.
 
 ## Support
 
