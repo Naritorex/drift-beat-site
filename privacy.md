@@ -111,7 +111,7 @@ Anyone can see a published level in BROWSE, or open it with its code. Players wh
 - **Likes:** which levels you've liked.
 - **Plays:** that you started a level from BROWSE, counted once per level per day, and whether it played to the level's own song, to an MP3 of yours or to the practice beat, so we can see how levels that need your own MP3 are played. Never which file it is, its name or anything in it: your MP3s stay on your phone.
 - **Clears:** that you finished a level with no crashes.
-- **Reports:** the level you reported and the reason you picked (its card, its name or its maker's, the level itself, spam). When three different players report a level, it's hidden automatically until we've looked at it. A report also sends a notification to our own phone, through a notification service (ntfy): it carries the level's code and the reason, never who reported it or who made the level.
+- **Reports:** the level you reported and the reason you picked (its card, its name or its maker's, the level itself, spam). When three different players report a level, it's hidden automatically until we've looked at it. A report also sends a notification to our own phone, through a notification service (ntfy): it carries the level's code and the reason, never who reported it or who made the level. So does the first level you publish: its code, its theme and how hard it is, never your name.
 - **Blocks:** the makers you've blocked, so their levels leave your BROWSE.
 - **Searches:** what you type in BROWSE's search is sent to our server to find levels. We don't keep it.
 
