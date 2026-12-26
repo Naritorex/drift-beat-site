@@ -4,7 +4,7 @@ title: Drift Beat privacy policy
 
 # Drift Beat privacy policy
 
-*Effective date: 23 December 2026*
+*Effective date: 25 December 2026*
 
 Drift Beat is a rhythm driving game for phones. It's made by ultimateprag, an independent developer ("we", "us"). This policy explains what information the game collects, why, who else handles it, how long it's kept, and how you can see or delete it. It covers the Drift Beat app on Android and iPhone, its online features, and this website.
 
@@ -109,7 +109,7 @@ Anyone can see a published level in BROWSE, or open it with its code. Players wh
 ### BROWSE: likes, plays, clears, reports and blocks
 
 - **Likes:** which levels you've liked.
-- **Plays:** that you started a level from BROWSE, counted once per level per day.
+- **Plays:** that you started a level from BROWSE, counted once per level per day, and whether it played to the level's own song, to an MP3 of yours or to the practice beat, so we can see how levels that need your own MP3 are played. Never which file it is, its name or anything in it: your MP3s stay on your phone.
 - **Clears:** that you finished a level with no crashes.
 - **Reports:** the level you reported and the reason you picked (its card, its name or its maker's, the level itself, spam). When three different players report a level, it's hidden automatically until we've looked at it.
 - **Blocks:** the makers you've blocked, so their levels leave your BROWSE.
