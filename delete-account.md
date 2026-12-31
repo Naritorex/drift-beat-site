@@ -21,7 +21,7 @@ Use this if you've uninstalled the game or lost your phone.
 
 Email **ultimateprag@gmail.com** with the subject "Delete my account", and include:
 
-- **your Player ID:** nine letters and numbers, like 7K2-9QX-4MD. In the game it's in your profile (tap your name at the top left, then look under ACCOUNT) and in Settings → Account;
+- **your Player ID:** nine letters and numbers, like 7K2-9QX-4MD. In the game it's at the foot of your profile (tap your name at the top left) and in Settings → Account;
 - **or, if you signed in with Google or Apple and don't have your Player ID:** send the email from that account's address, or tell us the address.
 
 We may ask you to confirm that the account is yours. We delete it within 30 days of your request and email you when it's done.

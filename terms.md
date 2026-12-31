@@ -4,7 +4,7 @@ title: Drift Beat terms of use
 
 # Drift Beat terms of use
 
-*Effective date: 26 December 2026*
+*Effective date: 31 December 2026*
 
 These terms are an agreement between you and ultimateprag ("we", "us"), who makes Drift Beat. They cover the game, its online features and this website. By playing Drift Beat, you agree to them. Our [privacy policy](privacy.html) explains what we collect and why.
 
@@ -28,7 +28,7 @@ You must be 13 or older to play Drift Beat. If you're under 18, or under the age
 
 ## The level rules
 
-These rules cover everything you make that other players can see: level titles, the line about a level, your maker name, covers you paint, and the levels themselves, including what their walls, glass and other pieces spell out or draw. The game shows them in short before your first publish, and on an iPhone before you first open BROWSE; this is the full version. We have no tolerance for objectionable content or for players who abuse others: such levels come down, and their makers lose publishing or their account.
+These rules cover everything you make that other players can see: level titles, the line about a level, your maker name, the photos you take for covers (and covers painted in older versions of the game), and the levels themselves, including what their walls, glass and other pieces spell out or draw. The game shows them in short before your first publish, and on an iPhone before you first open BROWSE; this is the full version. We have no tolerance for objectionable content or for players who abuse others: such levels come down, and their makers lose publishing or their account.
 
 Don't publish:
 
@@ -46,13 +46,14 @@ Don't publish:
 
 - The game checks titles, lines and maker names with a word filter, and refuses the ones it catches.
 - Any player can report a level from its page in BROWSE: its card, its name or its maker's, the level itself, or spam. When three different players report the same level, it's hidden automatically until we've reviewed it.
-- We review reports ourselves. Depending on what we find, we may put the level back, take its painted cover off, take the level down, stop showing a maker's painted covers, stop a maker publishing, or ban an account. A banned account can't publish, and its levels leave BROWSE.
+- We look at a cover photo before other players see it, until we've approved a few of its maker's.
+- We review reports ourselves. Depending on what we find, we may put the level back, take its cover off, take the level down, stop showing a maker's covers, stop a maker publishing, or ban an account. A banned account can't publish, and its levels leave BROWSE.
 - We can act without a report too, and we may remove anything that breaks these rules or the law.
 - Any player can block a maker. That maker's levels then leave the blocker's BROWSE.
 
 ### If we act on your level or account
 
-Email ultimateprag@gmail.com with your Player ID (in your profile, under ACCOUNT). We'll tell you why we acted, and we'll look again if you think we got it wrong.
+Email ultimateprag@gmail.com with your Player ID (at the foot of your profile). We'll tell you why we acted, and we'll look again if you think we got it wrong.
 
 ### Reporting illegal content
 
@@ -90,7 +91,7 @@ Anyone, even without the game, can report a level they believe is illegal: email
 - If a rev pack is refunded or charged back, its revs are taken back, even if that leaves your balance below zero; you keep what you'd already got, but can't spend revs until it's back above zero.
 - Some rewards come from watching an ad when you ask for one: a run's revs again, 50 revs, a second quest swap, or a car or a part to try for a run or three. Each is capped. If you've bought a car bundle, a kit or the Full Garage, you get them without the ad. We may change what an ad gives, or stop offering one.
 - The prize wheel's spins are free: one a day, one more for finishing the day's three quests and one more for watching an ad. Spins are never sold, for money or revs. The wheel's odds are shown in the game (ODDS), and its prizes are revs or items you don't own yet.
-- The Fastback and the Touge, and some emblems, are earned only and never sold.
+- Some emblems are earned only and never sold. The Fastback is yours on your seventh day of play, and the Touge can be won on the prize wheel; both also come in the Full Garage, and the Touge in its own bundle where that's for sale.
 - We may change what things cost in revs, what play earns, the login's rewards, the wheel and the quests. A change never takes away revs you have or items you own.
 
 ## Play fair

@@ -4,7 +4,7 @@ title: Drift Beat privacy policy
 
 # Drift Beat privacy policy
 
-*Effective date: 26 December 2026*
+*Effective date: 31 December 2026*
 
 Drift Beat is a rhythm driving game for phones. It's made by ultimateprag, an independent developer ("we", "us"). This policy explains what information the game collects, why, who else handles it, how long it's kept, and how you can see or delete it. It covers the Drift Beat app on Android and iPhone, its online features, and this website.
 
@@ -32,7 +32,7 @@ These stay on your phone and are never sent to us:
 - songs you add from your phone (the music files never leave it);
 - the game's technical log and the replay of your last run;
 - the game's own list of what you've bought (Google Play or the App Store keeps the real record), your last known revs balance and how far you've got with today's quests;
-- readings from your phone's motion sensor, used only to make your profile card shine as you tilt the phone.
+- readings from your phone's motion sensor, used only to make parts of the menus shine as you tilt the phone.
 
 Uninstalling the game, or clearing its data in your phone's settings, deletes them.
 
@@ -41,13 +41,13 @@ Uninstalling the game, or clearing its data in your phone's settings, deletes th
 - an account ID: a random code that identifies your account to our servers;
 - your Player ID: nine letters and numbers, like 7K2-9QX-4MD, shown only to you in your profile;
 - a sign-in session, kept on your phone and on our servers, so the game stays signed in;
-- your account's status: whether you may publish, whether your painted covers show publicly, whether you're banned, and which version of the level rules you've accepted.
+- your account's status: whether you may publish, whether your levels' covers show without us looking at them first, whether you're banned, and which version of the level rules you've accepted.
 
 We use these to run the online features: so a like or a play counts once per player, so your published levels belong to you, so we can find your account when you write to us, and to stop abuse.
 
 ### Signing in with Google or Apple (optional)
 
-If you choose SAVE YOUR PROGRESS and sign in:
+If you sign in to save your progress:
 
 - **with Google,** we receive an ID for your Google account, your email address, and the name and profile picture link that Google includes in every sign-in. Our sign-in service stores them with your account. The game uses your email address (Settings shows which account you're signed in with) and the ID. It doesn't use or show your Google name or picture.
 - **with Apple,** we receive an ID for your Apple account and an email address. If you choose Hide My Email, it's a private relay address from Apple. Our server also keeps a token Apple gives for your sign-in, used only to tell Apple to end the game's sign-in when you delete your account, as Apple requires.
@@ -99,10 +99,11 @@ To publish a level, you sign in with Google or Apple (see above). When you publi
 - the level, without the editor's working data;
 - its title and the line you wrote about it (both checked by the word filter);
 - your maker name, and a random ID for you as its maker, so the game can tell makers apart and blocking works;
-- how your car looks (which car, its paint and its neon), which the game draws on the level's card;
+- its cover photo, if you took one: a picture the game takes of the level itself, as you'd see it driving. The game never uses your phone's camera or the photos on your phone;
+- how your car looks (which car, its paint and its neon), which older versions of the game draw on the level's card;
 - when it was published and updated, and how many likes, plays and clears it has.
 
-If your level has a 32 × 32 cover you painted, it's stored with the level too, but other players only see it once we've marked you as a trusted maker. Until then they see the card with your car.
+We look at a cover photo before other players see it, unless we've approved a few of yours already; until then they see a picture of the level's world. When you take a new one, or when we turn one down or take it off, the old file is deleted from our servers. A 32 × 32 cover painted in an older version of the game is stored with its level too, but other players only see it once we've marked you as a trusted maker.
 
 Anyone can see a published level in BROWSE, or open it with its code. Players who play it download a copy to their phone. We use all this to share your level and to moderate what's published: the word filter, reports and our own review.
 
@@ -111,7 +112,7 @@ Anyone can see a published level in BROWSE, or open it with its code. Players wh
 - **Likes:** which levels you've liked.
 - **Plays:** that you started a level from BROWSE, counted once per level per day, and whether it played to the level's own song, to an MP3 of yours or to the practice beat, so we can see how levels that need your own MP3 are played. Never which file it is, its name or anything in it: your MP3s stay on your phone.
 - **Clears:** that you finished a level with no crashes.
-- **Reports:** the level you reported and the reason you picked (its card, its name or its maker's, the level itself, spam). When three different players report a level, it's hidden automatically until we've looked at it. A report also sends a notification to our own phone, through a notification service (ntfy): it carries the level's code and the reason, never who reported it or who made the level. So does the first level you publish: its code, its theme and how hard it is, never your name.
+- **Reports:** the level you reported and the reason you picked (its card, its name or its maker's, the level itself, spam). When three different players report a level, it's hidden automatically until we've looked at it. A report also sends a notification to our own phone, through a notification service (ntfy): it carries the level's code and the reason, never who reported it or who made the level. So does the first level you publish: its code, its theme and how hard it is, never your name. And so does a cover photo that waits for us to look at it: its level's code alone.
 - **Blocks:** the makers you've blocked, so their levels leave your BROWSE.
 - **Searches:** what you type in BROWSE's search is sent to our server to find levels. We don't keep it.
 
@@ -155,7 +156,7 @@ We receive your email address and what you write. We use them to answer you and 
 
 - No ads other than the rewarded ones you choose to watch, on Android alone (see "Ads"). The game itself never reads your advertising ID; Google's ad SDK does, as "Ads" describes.
 - No analytics or tracking tools from other companies in the game (our own small count of new players' first steps is described in "How new players get on"), and no advertising tools but Google's, for those ads.
-- No location (Google's ad SDK estimates a rough one from your IP address, as above), contacts, photos, camera or microphone.
+- No location (Google's ad SDK estimates a rough one from your IP address, as above), contacts, camera or microphone, and none of the photos on your phone (a level's cover photo is a picture the game takes of the level).
 - Nothing from other apps on your phone.
 
 If you allow it in your phone's settings, Google (Android vitals) or Apple may give us crash and performance statistics. They come from Google or Apple, under their own privacy policies, and they don't identify you.
@@ -163,10 +164,10 @@ If you allow it in your phone's settings, Google (Android vitals) or Apple may g
 ## Who else handles your information
 
 - **Supabase, Inc.** hosts our database, sign-in service and server functions. It handles your information only on our behalf and on our instructions, under a data processing agreement. Your information is stored in its data centre in the United States (US East, North Virginia).
-- **Google,** if you sign in with Google or buy through Google Play. Google handles the sign-in and the payment. Our server asks Google whether a purchase is real, and Google tells it about refunds. See [Google's privacy policy](https://policies.google.com/privacy).
-- **Apple,** if you sign in with Apple or buy through the App Store, in the same way. See [Apple's privacy policy](https://www.apple.com/legal/privacy/).
+- **Google,** if you sign in with Google or buy through Google Play. Google handles the sign-in and the payment. Our server asks Google whether a purchase is real, and Google tells it about refunds. As the game opens on Android it also asks Google Play, on your phone, whether a newer version is out. See [Google's privacy policy](https://policies.google.com/privacy).
+- **Apple,** if you sign in with Apple or buy through the App Store, in the same way. As the game opens on an iPhone it also asks the App Store which version is out: Apple sees your IP address, as any website does. See [Apple's privacy policy](https://www.apple.com/legal/privacy/).
 - **Google (AdMob),** on Android, if you ask for an ad (any of the rewards in "Ads"): its SDK collects the information in "Ads" and Google uses it under its own policies.
-- **Other players** see what you publish: your levels, their titles, lines and cards, your maker name and the levels' counts. They never see your Player ID, your email address, or what you liked, reported or blocked.
+- **Other players** see what you publish: your levels, their titles, lines, cards and cover photos, your maker name and the levels' counts. They never see your Player ID, your email address, or what you liked, reported or blocked.
 - **GitHub** hosts this website and logs visitors' IP addresses for security. See [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 - **Authorities,** only when the law requires it.
 
@@ -183,7 +184,7 @@ We don't sell your information, and we don't give it to advertisers or data brok
 
 - **Your account and everything linked to it:** until you delete your account.
 - **Unused anonymous accounts:** if an anonymous account hasn't been used for 90 days, and nothing was bought or published with it, it's deleted automatically, with everything in it.
-- **Published levels:** until you delete your account, ask us to take one down, or we remove it under the level rules. Copies other players already downloaded stay on their phones.
+- **Published levels and their cover photos:** until you delete your account, ask us to take one down, or we remove it under the level rules. Copies other players already downloaded stay on their phones.
 - **Reports:** kept until we've dealt with them. After that they no longer point to the player who made them.
 - **The daily road:** a ranked run's replay is deleted after 30 days; your ranked runs, daily bests, streak and the ads you watched for rewards stay with your account until you delete it.
 - **Revs:** the record of your revs, your login days, prize wheel spins, quests and what they gave you stay with your account until you delete it.
@@ -194,7 +195,7 @@ We don't sell your information, and we don't give it to advertisers or data brok
 
 ## Deleting your information
 
-- **In the game:** Settings (the gear, top right) → Account → hold HOLD TO DELETE ACCOUNT. Your account, cloud save, levels, published levels, likes, plays, clears, blocks, ranked runs, revs (and their records), the record of your first steps and purchase records are deleted at once. If you signed in with Apple, we also tell Apple to end the game's sign-in with your Apple ID.
+- **In the game:** Settings (the gear, top right) → Account → hold HOLD TO DELETE ACCOUNT. Your account, cloud save, levels, published levels with their cover photos, likes, plays, clears, blocks, ranked runs, revs (and their records), the record of your first steps and purchase records are deleted at once. If you signed in with Apple, we also tell Apple to end the game's sign-in with your Apple ID.
 - **By email:** if you no longer have the game, email ultimateprag@gmail.com with your Player ID. The steps are on [Delete your account](delete-account.html), with how to delete some things and keep your account.
 
 Uninstalling the game doesn't delete your account. Deleting your account doesn't delete what's on your phone, and doesn't take back what you bought from the store (a bundle or kit): restore it with RESTORE PURCHASES in the SHOP. Your revs, and what you got with them or earned (from the login, the wheel or quests), belong to the account: deleting it deletes them for good.
